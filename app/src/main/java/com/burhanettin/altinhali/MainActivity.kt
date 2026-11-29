@@ -578,7 +578,7 @@ class MainActivity : Activity() {
                 .setNegativeButton("Vazgeç", null)
                 .show()
         }
-        yazi("Altın Halı · sürüm 0.6", 13f, 0xFF90A4AE.toInt(), alt = 16)
+        yazi("Altın Halı · sürüm 1.0", 13f, 0xFF90A4AE.toInt(), alt = 16)
         dugme("← Geri", 0x33FFFFFF, Color.WHITE) { goster(Ekran.MENU) }
     }
 

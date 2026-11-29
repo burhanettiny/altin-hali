@@ -16,7 +16,7 @@ android {
         targetSdk = 36
         // Her GitHub derlemesinde artar (Play Store her yüklemede daha büyük sürüm kodu ister)
         versionCode = (System.getenv("GITHUB_RUN_NUMBER")?.toIntOrNull() ?: 0) + 10
-        versionName = "0.6"
+        versionName = "1.0"
     }
 
     buildFeatures {
